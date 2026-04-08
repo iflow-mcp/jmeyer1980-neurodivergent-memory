@@ -1,5 +1,5 @@
 {
-  "name": "neurodivergent-memory",
+  "name": "@iflow-mcp/jmeyer1980-neurodivergent-memory",
   "version": "0.3.0",
   "mcpName": "io.github.jmeyer1980/neurodivergent-memory",
   "description": "A Model Context Protocol server for knowledge graphs designed around neurodivergent thinking patterns",
@@ -26,7 +26,7 @@
     "provenance": true
   },
   "bin": {
-    "neurodivergent-memory": "./build/index.js"
+    "iflow-mcp_jmeyer1980-neurodivergent-memory": "./build/index.js"
   },
   "files": [
     "build",
